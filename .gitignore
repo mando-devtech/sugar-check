@@ -1,0 +1,28 @@
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+local.properties
+*.jks
+*.keystore
+
+# Android / Gradle / IDE
+.gradle/
+build/
+app/build/
+captures/
+.navigation/
+.idea/
+*.iml
+.cxx/
+
+# Legacy / Other
+node_modules/
+dist/
+.venv/
+__pycache__/

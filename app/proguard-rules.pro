@@ -1,0 +1,1 @@
+# Sugar Check Proguard rules
